@@ -554,11 +554,11 @@ button:hover, .action-btn:hover {
         
         // DATE ISSUED - LEFT ALIGNED, SHIFTED FURTHER RIGHT
         // Base position (12% from left) + 12-character space prefix shifts it right.
-        ctx.font = `14px 'Inter', sans-serif`;
+        ctx.font = `10px 'Inter', sans-serif`;
         ctx.fillStyle = '#000';
         ctx.textAlign = 'left';
         const dateY = canvas.height * 0.78;
-        const dateX = canvas.width * 0.15;
+        const dateX = canvas.width * 0.10;
         const datePrefix = '            '; // 12 spaces to shift right
         ctx.fillText(`${datePrefix}DATE ISSUED: ${today}`, dateX, dateY);
         
