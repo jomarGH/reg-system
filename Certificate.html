@@ -559,7 +559,6 @@ button:hover, .action-btn:hover {
         ctx.textAlign = 'left';
         const dateY = canvas.height * 0.78;
         const dateX = canvas.width * 0.10;
-        const datePrefix = '            '; // 12 spaces to shift right
         ctx.fillText(`${datePrefix}DATE ISSUED: ${today}`, dateX, dateY);
         
         resolve(canvas.toDataURL('image/png'));
