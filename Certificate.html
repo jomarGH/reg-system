@@ -556,8 +556,8 @@ button:hover, .action-btn:hover {
         ctx.font = `10px 'Inter', sans-serif`; // Slightly larger for readability
         ctx.fillStyle = '#000';
         ctx.textAlign = 'right';
-        const dateY = canvas.height * 0.83;    // Moved DOWN to match the signatures
-        const dateX = canvas.width * 0.94;     // 94% from the left (pulls it in from the edge)
+        const dateY = canvas.height * 0.78;    // Moved DOWN to match the signatures
+        const dateX = canvas.width * 0.90;     // 94% from the left (pulls it in from the edge)
         ctx.fillText(`DATE ISSUED: ${today}`, dateX, dateY);
         
         resolve(canvas.toDataURL('image/png'));
